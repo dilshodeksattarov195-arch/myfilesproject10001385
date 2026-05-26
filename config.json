@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "searchptringify",
+        "uuid": 8019150,
+        "checksum": "gskly8"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "production"
+    }
+}
